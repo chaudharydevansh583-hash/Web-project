@@ -1,0 +1,18 @@
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Lato', sans-serif;
+  background: #050510;
+  color: #fff;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+body {
+  overflow-x: hidden;
+}
